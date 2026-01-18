@@ -420,8 +420,3 @@ All rate limiting and concurrency settings are configurable via environment vari
 - Ensure worker is running (`npm run dev` in backend)
 - Check BullMQ queue status
 
-## 📄 License
-
-This project is part of the ReachInbox hiring assignment.
-
-Demo Video Link : https://drive.google.com/file/d/1dmASp4eGlPdFRnFW2PK9j9rxvTVeENzQ/view?usp=drive_link
